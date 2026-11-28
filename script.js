@@ -70,7 +70,7 @@ const festivalDetails = {
   },
   hanumanJayanti: {
     tag: "Special Puja",
-    title: "Hanuman Jayanti",
+    title: "Vinayaka Chavithi (Ganesh Chaturthi)",
     history:
       "Hanuman Jayanti honors Lord Anjaneya Swamy's birth with abhishekam, sindhoora alankaram, and devotional chanting.",
       photos: [
@@ -91,7 +91,7 @@ const festivalDetails = {
   },
   vinayakaChavithi: {
     tag: "Festival Celebration",
-    title: "Vinayaka Chavithi (Ganesh Chaturthi)",
+    title: "Dussera",
     history:
       "Observed on Bhadrapada Shukla Chaturthi, Vinayaka Chavithi celebrates Lord Ganesha—Vighnaharta (remover of obstacles) and Pratham Pujya—with clay idol installation, modaks, durva grass offerings, daily aarti, and community celebrations.",
     photos: ["Images/festival2.jpeg", "Images/photo4.jpeg"]
